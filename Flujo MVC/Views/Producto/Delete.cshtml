@@ -1,0 +1,16 @@
+﻿@model Flujo_MVC.Models.Producto
+
+<h2>Eliminar Producto</h2>
+
+<h4>¿Es lo que queres eliminar?</h4>
+
+<div>
+    <p><strong>Nombre:</strong> @Model.Nombre</p>
+    <p><strong>Precio:</strong> @Model.Precio</p>
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
